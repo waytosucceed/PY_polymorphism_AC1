@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AC1</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .container {
+            max-width: 1500px;
+            /* margin: 1rem 2rem; */
+            padding: 1rem 2rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 90%;
+        }
+
+        h2 {
+            font-family: Comic Sans MS;
+        }
+
+        table {
+            width: 60%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+
+        th,
+        td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <h1 class="text-center mt-2">Polymorphism</h1>
+    <div class="container mt3" style="line-height: 2.5rem;">
+        <p style="line-height: 2.5rem;">
+            Imagine I ask you to draw a picture. You have three tools: <b>a pencil</b>, <b>a pen</b>, and <b>a paintbrush</b>. What happens when you start drawing with each of them? 
+
+<br><span style="color: red;">What happens when you start drawing with each of them?</span>
+
+        </p>
+        <ul>
+            <li><b>Pencil:</b> Makes a light sketch.</li>
+            <li><b>Pen:</b> Draws a dark, permanent line.</li>
+            <li><b>Brush:</b> Paints a colorful stroke.</li>
+        </ul>
+        <p>
+            Here, the action <b>‘draw a picture’</b> is the same, but the behavior is different. This is exactly what <b style="color: blueviolet;">polymorphism</b> is in programming.
+        </p>
+        
+
+        <h2 style="color: rgb(221, 56, 38); text-align: center;">
+            <u>What is Polymorphism?</u> 
+        </h2>
+       
+        
+
+       
+        <p>
+            The word <b style="color: blueviolet;">polymorphism</b> comes from the Greek: 
+        </p>
+        <ul>
+            <li>“poly” means <i>many</i></li>
+            <li>“morph” means <i>forms</i></li>
+        </ul>
+        <p>
+           So, <b style="color: blueviolet;">polymorphism</b> literally means <i>“many forms.”</i>
+
+<br><br><b>In programming, polymorphism means:</b>
+<br>The same operation can be performed in different ways, depending on the type of object involved.
+
+        </p>
+        <br>
+         <h2 style="color: rgb(221, 56, 38); text-align: center;">
+            <u>Polymorphism in Operators and Built-in Functions</u> 
+        </h2>
+        <p>
+          Some built-in functions and operators in Python also behave differently depending on the type of object they work with.
+<br>Let us have a look at some of these functions and operators that exhibit polymorphism.
+
+<br><br><b style="color: rgb(68, 164, 132);">len() Function</b>
+<br>Let’s see how the <b>len()</b> function exhibits polymorphism.
+<br>The <b>len()</b> function can be used on different types of objects, and it behaves differently depending on the object. 
+        </p>
+        <ul>
+            <li>
+                If we use <b>len()</b> and pass it a list, it returns the number of elements in the list.
+                <br><img width="25%" src="./images/Image_20.png" alt="">
+            </li>
+            <br><li>
+                If we use <b>len()</b> and pass it a string, it returns the number of characters in the string.
+                <br><img width="25%" src="./images/Image_21.png" alt="">
+            </li>
+            <br><li>
+                If we use <b>len()</b> and pass it a dictionary, it returns the number of key-value pairs in the dictionary.
+                <br><img width="35%" src="./images/Image_22.png" alt="">
+            </li>
+        </ul>
+        <p>
+            <b style="color: rgb(68, 164, 132);">+ Operator</b>
+<br>Let’s look at the + operator and see how it exhibits polymorphism.
+<br>The + operator can be used with different types of objects, and it behaves differently depending on the type.
+
+        </p>
+        <ul>
+            <li>
+                If we use <b>+</b> with numbers, it performs <b>addition</b>.
+                <br><img width="18%" src="./images/Image_23.png" alt="">
+            </li>
+            <br><li>
+                If we use <b>+</b> with strings, it performs <b>concatenation</b>.
+                <br><img width="24%" src="./images/Image_24.png" alt="">
+            </li>
+            <br><li>
+                If we use <b>+</b> with lists, it <b>merges the lists into a single list</b>.
+                <br><img width="32%" src="./images/Image_25.png" alt="">
+            </li>
+        </ul>
+        <p>
+            <b style="color: rgb(68, 164, 132);">* Operator</b>
+<br>The * operator is another example of polymorphism in Python. Depending on the type of object it works with, it behaves differently.
+
+        </p>
+        <ul>
+            <li>
+                If we use <b>*</b> with <b>numbers</b>, it performs <b>multiplication</b>.
+                <br><img width="18%" src="./images/Image_26.png" alt="">
+            </li>
+            <br><li>
+                If we use <b>*</b> between a <b>string</b> and an <b>integer</b>, it <b>repeats the string</b>.
+                <br><img width="22%" src="./images/Image_27.png" alt="">
+            </li>
+            <br><li>
+                If we use <b>*</b> between a <b>list</b> and an <b>integer</b>, it <b>repeats the list elements</b>.
+                <br><img width="40%" src="./images/Image_28.png" alt="">
+            </li>
+        </ul>
+        <p>
+           Polymorphism allows functions and operators to work in different ways depending on the object type. This makes Python code flexible and reusable.
+        </p>
+       
+        <br>
+        <h2 style="color: rgb(221, 56, 38); text-align: center;"><u>Polymorphism in OOP</u></h2>
+        <p>
+            Polymorphism is not limited to operators and built-in functions. It is one of the very important concepts of Object-Oriented Programming (OOP). In OOP, the same method can behave differently in different classes. This allows us to write flexible and reusable code. 
+
+<br>Let's understand this concept in programming. We'll create the following two classes:
+
+
+        </p>
+        <ul>
+            <li><b>ReportCard </b></li>
+            <li><b>DailyPlanner </b></li>
+
+        </ul>
+        <p>
+            We will see how both of these classes can have methods with the same name, but each method behaves differently.
+
+
+<br><br><b style="color: rgb(68, 164, 132);">Creating the ReportCard Class</b>
+<br><b style="color: rgb(68, 164, 132);font-size: 1.3rem;">Defining the class and attributes</b>
+<br>Let’s start by defining the ReportCard class.
+<br><img width="25%" src="./images/Image_1.png" alt="">
+<br>This class will have an attribute <b>marks</b>, which is going to be a dictionary that stores subject names as keys and their respective marks as values. To set this up, we’ll define the <b>__init__()</b> method that accepts a dictionary as a parameter and initializes the <b>marks</b> attribute.
+<br><img width="30%" src="./images/Image_2.png" alt="">
+<br><br><b style="color: rgb(68, 164, 132);">Defining the generate() method</b>
+<br>Next, we’ll define a method called generate inside the ReportCard class.
+<br>The purpose of this method is:
+
+        </p>
+        <ul>
+            <li>To calculate the <b>average marks</b>.</li>
+            <li>To determine the <b>grade</b> based on that average.</li>
+        </ul>
+        <p>
+            The grading criteria can be:
+        </p>
+        <ul>
+            <li><b>A:</b> Average ≥ 90</li>
+            <li><b>B:</b> Average ≥ 75 and < 90</li>
+            <li><b>C:</b> Average ≥ 50 and < 75</li>
+            <li><b>D:</b> Average < 50</li>
+        </ul>
+        <p>
+            Let’s define <b>generate()</b> method and print "Generating Report Card..."
+<br><img width="37%" src="./images/Image_3.png" alt="">
+<br><br><b style="color: rgb(68, 164, 132);">Calculating Total and Average</b>
+<br>Now, we will calculate the total marks using <b>sum(self.marks.values())</b>
+        </p>
+        <ul>
+            <li><b>self.marks</b> refers to the attribute marks of our ReportCard object, which is a dictionary containing subject names as keys and marks as values.</li>
+            <li><b>self.marks.values()</b> returns all the values from the dictionary.</li>
+            <li><b>sum()</b> function adds all the numbers returned by <b>self.marks.values()</b></li>
+        </ul>
+        <p>
+            So, if self.marks = {"Math": 95, "Science": 88, "English": 92}
+<br>Then, sum(self.marks.values()) will give 95+88+92 = 275
+<br>Let’s find the total marks and store them in a variable <b>total</b>.
+<br><img width="37%" src="./images/Image_4.png" alt="">
+
+<br>Next, we need to calculate the average marks. This can be calculated by dividing the total marks by the number of subjects. We will use <b>len(self.marks)</b> to get the number of subjects in the dictionary. We then divide the <b>total</b> by this value and store the result in the variable <b>average</b>.
+<br><img width="37%" src="./images/Image_5.png" alt="">
+<br><br><b style="color: rgb(68, 164, 132);">Determining Grade Using Conditional Expressions</b>
+<br>Now, based on this average, we need to decide the grade.
+<br>Next, we need to determine the grade based on the average marks. We can do this using a <b style="color: blueviolet;">conditional expression</b>, also called a <b style="color: blueviolet;">ternary operator</b> in Python. It allows us to write an if-else statement in a single line.
+<br><b style="color: rgb(54, 160, 54)"><u>Syntax:</u></b>
+<br>value_if_true if condition else value_if_false
+<br><b style="color: blue;">Example:</b>
+        </p>
+        <table style="width: 90%;font-size: 1.4rem;">
+            <thead>
+                <tr>
+                    <th>Using if-else</th>
+                    <th>Using Conditional Expression</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <pre>
+if marks >=50:  
+   result = "Pass"
+else:
+   result = "Fail"
+                        </pre>
+
+                    </td>
+                    <td>
+                        result = "Pass" if marks >= 50 else "Fail"
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+<p>In <b>result = "Pass" if marks >= 50 else "Fail"</b>, it means:
+
+
+        </p>
+        <ul>
+            <li>If marks >= 50 is true, result will be "Pass".</li>
+            <li>Otherwise, result will be "Fail".</li>
+        </ul>
+        <p>
+            Now, let’s apply this to our grading logic. We will have three conditions.
+<br><img width="50%" src="./images/Image_6.png" alt="">
+<br>Here’s what happens:
+
+        </p>
+        <ul>
+            <li>
+                If average >= 90, grade will be "A".
+                <br><img width="55%" src="./images/Image_7.png" alt="">
+            </li>
+            <br><li>
+                If not, it checks average >= 75. If true, grade will be "B".
+                <br><img width="55%" src="./images/Image_8.png" alt="">
+            </li>
+            <br><li>
+                Otherwise, grade will be "C".
+                <br><img width="55%" src="./images/Image_9.png" alt="">
+            </li>
+        </ul>
+        <p>
+           <b style="color: rgb(68, 164, 132);">Displaying Average and Grade</b>
+<br>Now, let’s display average and grade.
+<br><img width="50%" src="./images/Image_10.png" alt="">
+
+<br><br><b style="color: rgb(68, 164, 132);">Creating the Object and Calling the generate() Method</b>
+<br>Now, let’s create an object of ReportCard by passing a dictionary with subjects as keys and marks as values, and then call the generate() method to see the output.
+<br><img width="50%" src="./images/Image_11.png" alt="">
+
+
+
+<br><br><b style="color: rgb(68, 164, 132);">Using Format Specifiers for Readable Output</b>
+<br><span>Did you notice the number of digits after decimal for average?</span>
+<br>It is not very readable.We can control the number of digits after the decimal using a <b style="color: blueviolet;">format specifier</b>.
+<br>In Python, a <b style="color: blueviolet;">format specifier</b> lets us control how a value is presented. <br>For example, we can choose: 
+        </p>
+        <ul>
+            <li>How many digits to show after the decimal</li>
+            <li>How to display numbers as integers, floating point, or percentages</li>
+        </ul>
+        <p>
+            <b style="color: rgb(55, 170, 55);"><u>Syntax (using f-strings):</u></b>
+<br>{variable:format_specifier}
+<br><br><b style="color: blue;">Example:</b> 
+<br>pi = 3.1415926535
+<br>print(f"{pi:.2f}")  # <b>Output:</b> 3.14
+<br>Here, <b>.2f</b> means a <b>fixed-point number with 2 digits after the decimal</b>.
+<br>Now let’s use this in our generate() method to make the average more readable.
+<br><img width="50%" src="./images/Image_12.png" alt="">
+
+<br><br><b style="color: rgb(68, 164, 132);">Creating the DailyPlanner Class</b>
+<br><b style="color: rgb(68, 164, 132);font-size: 1.3rem;">Defining the class and attributes</b>
+<br>Let’s now define another class called DailyPlanner.
+<br><img width="25%" src="./images/Image_13.png" alt="">
+<br>This class will have an attribute <b>tasks</b>, which is a list of strings representing daily activities. To set this up, we define the __init__() method that accepts a list as a parameter and initializes the <b>tasks</b> attribute.
+<br><img width="28%" src="./images/Image_14.png" alt="">
+<br><br><b style="color: rgb(68, 164, 132);">Defining the generate() method</b>
+<br>Next, we’ll define a method called <b>generate() </b>inside the DailyPlanner class. The purpose of this method is to display all tasks in the order they should be done.
+<br>Let’s define generate() method and print "Generating Daily Planner..."
+<br><img width="40%" src="./images/Image_15.png" alt="">
+
+<br><br><b style="color: rgb(68, 164, 132);">Displaying Tasks</b>
+<br>We’ll use the enumerate() function to get both the index and the task from self.tasks. Then we’ll loop through each task and display it with its position in the list.
+<br><img width="42%" src="./images/Image_16.png" alt="">
+<br><br><b style="color: rgb(68, 164, 132);">Creating the Object and Calling the generate() Method</b>
+<br>Now, let’s create an object of DailyPlanner by passing a list of tasks, and then call the generate() method to see the output.
+<br><img width="48%" src="./images/Image_17.png" alt="">
+
+<br><br><b style="color: rgb(68, 164, 132);">Demonstrating Polymorphism</b>
+<br>Notice how both classes have a method named generate(), but they perform differently.
+
+        </p>
+        <ul>
+            <li>The <b>generate()</b> method in the <b>ReportCard</b> class calculates the average marks and grade.</li>
+            <li>The <b>generate()</b> method in the <b>DailyPlanner</b> class displays daily tasks.</li>
+        </ul>
+        <p>
+            This is exactly what polymorphism is: the same method name behaving differently depending on the class it belongs to.
+        </p>
+        <div style="display: flex;gap: 1%; border: 2px solid black;">
+            <div style="width: 48.5%;padding: 1%;text-align: center;justify-content: center; border-right: 2px solid black;"><br><img width="95%" src="./images/Image_18.png" alt=""></div>
+            <div style="width: 48.5%;padding: 1%;text-align: center;justify-content: center;"><br><img width="95%" src="./images/Image_19.png" alt=""></div>
+        </div>
+
+        <br>
+       
+        
+        <br>
+    </div>
+
+    <!-- Modals -->
+    <br><br>
+
+
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
